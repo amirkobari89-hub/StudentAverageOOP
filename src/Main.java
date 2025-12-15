@@ -12,7 +12,7 @@ void main() {
 
         while (score < 0 || score > 20) {
             score = Integer.parseInt(
-                    IO.readln("❌ نمره نامعتبر! (0 تا 20): ")
+                    IO.readln(" نمره نامعتبر! (0 تا 20): ")
             );
         }
 
@@ -27,7 +27,7 @@ void main() {
     System.out.println("بیشترین نمره: " + student.getMaxScore());
 
     if (student.isPassed())
-        System.out.println("وضعیت: ✅ قبول");
+        System.out.println("وضعیت:  قبول");
     else
-        System.out.println("وضعیت: ❌ مردود");
+        System.out.println("وضعیت:  مردود");
 }
